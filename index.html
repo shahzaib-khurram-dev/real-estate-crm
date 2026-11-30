@@ -10,23 +10,29 @@
 </head>
 
 <body>
-    <button id="login-btn">login</button>
+    <h1>Find Your Dream Home</h1>
+    <div class="auth-btns">
+        <button id="login-btn">login</button>
+        <button id="register-btn">register</button>
+    </div>
     <dialog id="login-auth-modal" class="modal">
+        <h3>Login to your Account</h3>
         <button id="login-close-btn" class="close-modal-btn">&times;</button>
         <p class="err-msg"></p>
         <form class="login-form" id="login-form" method="dialog">
             <label for="login-username">Username</label>
-            <input type="text" required id="login-username" autocomplete="off" autofocus>
+            <input type="text" required id="login-username" autocomplete="off" autofocus
+                placeholder="Enter Your Username">
             <label for="login-password">Password</label>
             <div class="pass-div">
-                <input type="password" required id="login-password">
+                <input type="password" required id="login-password" placeholder="Enter Your Password">
                 <button type="button" class="show-pass">show</button>
             </div>
             <button id="login-submit-btn">Submit</button>
         </form>
     </dialog>
-    <button id="register-btn">register</button>
     <dialog id="register-auth-modal" class="modal">
+        <h3>Create your Account</h3>
         <button id="register-close-btn" class="close-modal-btn">&times;</button>
         <p class="err-msg"></p>
         <form class="register-form" id="register-form" method="dialog">
