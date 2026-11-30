@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <script type="module" src="../src/js/dashboard.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="search-bar">
+            <img src="../public/assets/search.png" alt="" class="search-icon">
+            <input type="text" name="search" id="search" placeholder="Search Properties by Title..." autocomplete="off">
+        </div>
+        <p class="header-title">Dashboard</p>
+        <button class="add-prop" type="button">+ Add Property</button>
+    </header>
+    <main>
+        <div class="property-container">
+        </div>
+        <aside>
+            <div class="user-prop-container">
+                <h3>Your Properties
+                </h3>
+            </div>
+            <div class="infinte-scroll">
+                <h3>Property News</h4>
+                    <span id="dummy-text">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio reprehenderit ducimus cum
+                        pariatur
+                        soluta quidem commodi ipsam fugit dolorum quod corrupti officiis asperiores adipisci recusandae,
+                        tempora aliquid quaerat numquam temporibus?
+                        Ducimus porro nisi veniam saepe corporis iste nostrum dolores sed quas iusto voluptates fugiat
+                        possimus reprehenderit praesentium ratione excepturi repudiandae dignissimos modi, illo eligendi
+                        molestiae enim ex. Quaerat, tempora minima.
+                        Animi dolore officiis similique accusantium odio fugit illo at voluptates, corporis unde
+                        perspiciatis repellendus quo eum alias sunt doloribus consequatur, nisi repudiandae a porro
+                        laborum
+                        officia nostrum! Autem, magnam rem.
+                        Non incidunt et, sint voluptatem possimus perspiciatis quisquam iste voluptas, corrupti, ut
+                        adipisci
+                        eveniet? Sunt dolor quia rem quidem totam similique, dicta dignissimos aperiam modi tenetur
+                        distinctio officia amet iure?
+                        Aliquam voluptates quod at facilis dolorem, fugiat, nihil assumenda dolorum nisi non deserunt!
+                        Cum
+                        voluptas quasi quibusdam necessitatibus tenetur, fugit maxime maiores sunt facere, iure numquam
+                        harum, saepe placeat nobis!
+                        Provident ratione aperiam, perspiciatis, reiciendis enim, eius a accusantium natus quasi sunt
+                        veritatis. Doloribus voluptate, aspernatur facere beatae minus dolorum, quidem quod, eius quae
+                        porro
+                        enim consequatur laboriosam ipsam itaque?
+                        Fugit iusto repellendus consequatur at autem ipsam? Saepe numquam totam corporis veniam sed
+                        deleniti
+                        quo repudiandae enim perspiciatis. Sapiente molestiae, magni totam eos perferendis asperiores ad
+                        mollitia error cumque unde.
+                        Rerum consequuntur fuga placeat excepturi asperiores numquam dolorem modi quisquam doloribus non
+                        ullam, iusto, ipsa reprehenderit ex incidunt, odio magni eos fugit doloremque dicta minus?
+                        Tempore,
+                        asperiores. Asperiores, optio qui.
+                        Veniam iste repudiandae nobis repellendus laudantium modi. Repudiandae debitis commodi illum
+                        doloremque ipsam odit. Accusantium dolore, dolorem commodi ipsum facilis possimus incidunt vero,
+                        fuga, maiores eos corrupti ratione aperiam modi!
+                        Odio repellat eveniet dicta mollitia amet. Voluptas aspernatur expedita eveniet commodi itaque
+                        quia,
+                        totam tempora officiis sint quis fugit necessitatibus, mollitia dolorem esse praesentium
+                        similique
+                        a. Quidem, quas. Similique, fugit?
+                    </span>
+            </div>
+        </aside>
+    </main>
+    <dialog id="prop-modal" class="modal">
+        <h3>Add Property
+        </h3>
+        <button id="prop-btn-close" class="close-modal-btn">&times;</button>
+        <p class="prop-err-msg"></p>
+        <form class="add-prop-form" id="add-prop-form" method="dialog">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" placeholder="e.g. 5 marla house for sale...">
+            <div class="prop-type-container">
+                <label for="property-type-opt">Type</label>
+                <select id="property-type-opt" name="prop-type">
+                    <option disabled selected>Select...</option>
+                    <option value="house">House</option>
+                    <option value="flat">Flat</option>
+                    <option value="plot">Plot</option>
+                    <option value="commercial">Commercial</option>
+                </select>
+            </div>
+            <div class="prop-area-div">
+                <div>
+                    <label for="prop-area">Area</label>
+                    <input type="text" placeholder="5" name="prop-area" id="prop-area">
+                </div>
+                <div>
+                    <label for="marla">
+                        <input type="radio" name="unit" id="marla" value="marla">
+                        <span>Marla</span>
+                    </label>
+                    <label for="kanal">
+                        <input type="radio" id="kanal" name="unit" value="kanal">
+                        <span>Kanal</span>
+                    </label>
+                </div>
+            </div>
+    
+            <label for="price">Price</label>
+            <input type="number" id="price" required autocomplete="off" name="price" placeholder="e.g. 7,800,000">
+            <label for="location">Location</label>
+            <input type="text" id="location" required autocomplete="off" name="location"
+                placeholder="e.g. DHA Phase 5, Lahore">
+            <!-- <div> -->
+                <label for="nbr-bedroom">Bedrooms</label>
+                <input type="number" name="nbr-bedroom" id="nbr-bedroom">
+                <label for="nbr-bathroom">Bathrooms</label>
+                <input type="number" name="nbr-bathroom" id="nbr-bathroom">
+                <label for="nbr-floors">Floors</label>
+                <input type="number" id="nbr-floors" name="nbr-floors">
+            <!-- </div> -->
+            <label for="description">Description</label>
+            <textarea id="description" name="description"></textarea>
+            <div>
+                <span>Upload Image</span>
+                <!-- <input type="file" name="image" id="image-upload" placeholder="add images"> -->
+                <input type="text" name="image" id="image-upload" placeholder="add image url">
+            </div>
+            <div>
+                <span>Property for:</span>
+                <label for="rent">
+                    <input type="radio" name="prop-for-attr" id="rent" value="rent">
+                    <span>Rent</span>
+                </label>
+                <label for="sale">
+                    <input type="radio" id="sale" name="prop-for-attr" value="sale">
+                    <span>Sale</span>
+                </label>
+            </div>
+            <button id="register-submit-btn">Add Property</button>
+        </form>
+    </dialog>
+</body>
+
+</html>
