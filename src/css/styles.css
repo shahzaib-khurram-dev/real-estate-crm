@@ -17,18 +17,34 @@ header {
 
 .modal:modal {
     width: 50%;
-    height: 80vh;
-    background-color: bisque;
+    height: 90vh;
+    background-color: white;
     border-radius: 1.5rem;
+    border: none;
     position: fixed;
     inset: 0;
     margin: auto;
+    padding-inline: 4%;
+}
+
+.modal::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal::-webkit-scrollbar-thumb {
+    background-color: green;
+    border-radius: 12px;
 }
 
 .close-modal-btn {
     position: absolute;
     top: 1rem;
     right: 1rem;
+    border-radius: 50%;
+    border: none;
+    width: 30px;
+    height: 30px;
+    font-size: large;
 }
 
 .login-form,
@@ -36,13 +52,65 @@ header {
 .add-prop-form {
     display: flex;
     flex-direction: column;
-    padding-top: 10%;
-    padding-inline: 6%;
+    gap: 8px;
+}
+
+.add-prop {
+    width: 120px;
+    height: 30px;
+    padding-top: 0;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#register-submit-btn {
+    border: none;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    height: 28px;
+}
+
+#prop-modal label {
+    font-weight: 600;
+}
+
+.prop-type-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.prop-area-div {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#property-type-opt {
+    width: 90%;
+    height: 25px;
+}
+
+#search {
+    width: 350px;
+    height: 30px;
+    outline: none;
+    padding-left: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+.header-title {
+    font-size: 1.5rem;
+    font-weight: bold;
 }
 
 .pass-div {
     display: flex;
-    /* justify-content: space-between; */
     background-color: white;
 }
 
@@ -56,10 +124,160 @@ header {
     background-color: transparent
 }
 
-.err-msg {
+.err-msg, .prop-err-msg {
     width: 80%;
     margin-inline: auto;
     margin-bottom: 0;
     text-align: center;
     background-color: white;
+}
+
+main {
+    display: flex;
+    align-items: flex-start;
+}
+
+.property-container {
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 70%;
+}
+
+.card {
+    max-width: 200px;
+    height: 270px;
+    border-radius: 6px;
+    padding: 6px;
+    box-shadow: 0px 2px 2px 2px rgba(144, 123, 123, 0.599);
+}
+
+.search-icon {
+    width: 22px;
+    position: absolute;
+    top: 13px;
+    left: 26px;
+    opacity: 0.6;
+}
+
+#card-title {
+    margin-block: 0;
+    font-size: 16px;
+}
+
+.prop-price {
+    margin-block: 6px;
+    color: green;
+    font-size: 1rem;
+}
+
+.icons {
+    width: 18px;
+}
+
+.listing-link {
+    text-decoration: none;
+    color: black;
+}
+
+.icon-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding-top: 8px;
+}
+
+.icon-container div {
+    width: 48px;
+}
+
+.icon-container p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.prop-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.adtype-para {
+    margin-block: 0;
+    font-size: 12px;
+    background-color: rgba(0, 128, 0, 0.303);
+    padding: 2px 4px 2px 4px;
+    border-radius: 5px;
+}
+
+#prop-card-img {
+    width: 100%;
+    height: 60%;
+    border-radius: 6px;
+}
+
+aside {
+    width: 30%;
+    border-left: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.infinte-scroll {
+    height: 91vh;
+    overflow-y: auto;
+    padding-inline: 1rem;
+}
+
+.infinte-scroll::-webkit-scrollbar {
+    width: 8px;
+}
+
+.infinte-scroll::-webkit-scrollbar-thumb {
+    background-color: green;
+    border-radius: 12px;
+}
+
+.user-prop-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.user-prop-container::-webkit-scrollbar-thumb {
+    background-color: green;
+    border-radius: 12px;
+}
+
+.user-prop-container {
+    height: 250px;
+    overflow-y: auto;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    padding: 4px 16px 4px 16px;
+}
+
+.user-prop-card {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    margin-bottom: 2px;
+}
+
+.user-prop-card img {
+    width: 70px;
+    flex-shrink: 0;
+    border-radius: 4px;
+} 
+
+.prop-basic-info p {
+    margin: 0;
+}
+
+.sidebar-prop-price {
+    color: green;
+    font-weight: 600;
+}
+
+.sidebar-prop-title {
+    font-weight: 600;
 }
