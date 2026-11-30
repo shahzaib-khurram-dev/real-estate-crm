@@ -71,6 +71,7 @@ export function initDashboard() {
             area: fd.get('prop-area'),
             unit: fd.get('unit'),
             price: fd.get('price'),
+            location: fd.get('location'),
             numBedroom: fd.get('nbr-bedroom'),
             numBathroom: fd.get('nbr-bathroom'),
             numFloors: fd.get('nbr-floors'),
@@ -88,6 +89,8 @@ export function initDashboard() {
         isValidRange(el.area, 1, 200, 'area can be 1-200')
         isInList(el.unit, ['marla', 'kanal'], `Invalid Unit ${el.unit}`)
         isValidRange(el.price, 10000, 1000000000, 'Price range is 10000 to 100 crore')
+        if (!el.location)
+            throw new Error('Must Provide Location')
         isValidRange(el.numBedroom, 1, 100, 'Incorrect range for bedrooms')
         isValidRange(el.numBathroom, 1, 100, 'Incorrect range for bathrooms')
         isValidRange(el.numFloors, 1, 50, 'Incorrect range for floors')
@@ -109,7 +112,7 @@ export function initDashboard() {
         container.innerHTML = ''
         if (allProperties) {
             allProperties.forEach((prop, i) => {
-                container.innerHTML += `<a href="./listing.html/${i}" class="listing-link">
+                container.innerHTML += `<a href="./listing.html?id=${i}" class="listing-link">
             <div class="card">
                 <img id="prop-card-img" src=${prop.image} alt="">
                 <h4 id="card-title">${prop.title}</h4>
@@ -142,7 +145,7 @@ export function initDashboard() {
         const userProps = properties?.filter(prop => prop.addedBy === user)
         if (userProps) {
             userProps.forEach((prop, i) => {
-                userPropContainer.innerHTML += `<a href="./listing.html/${i}" class="listing-link">
+                userPropContainer.innerHTML += `<a href="./listing.html?id=${i}" class="listing-link">
                 <div class="user-prop-card">
                 <img src=${prop.image} alt="">
                 <div class="prop-basic-info">
