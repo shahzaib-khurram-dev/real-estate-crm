@@ -1,5 +1,6 @@
 export function initAuth() {
 
+    sessionStorage.clear()
     const loginBtn = document.querySelector('#login-btn')
     const loginForm = document.querySelector('#login-form')
     const loginDialog = document.querySelector('#login-auth-modal')
