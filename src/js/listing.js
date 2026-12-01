@@ -1,5 +1,9 @@
 export function initListingPage() {
 
+    if (!JSON.parse(sessionStorage.getItem('user_session'))) {
+        window.location.replace('../index.html')
+    }
+
     const img = document.querySelector('.listing-img')
     const price = document.querySelector('.listing-price')
     const title = document.querySelector('.listing-title')
@@ -9,7 +13,7 @@ export function initListingPage() {
     const floor = document.querySelector('#floor')
 
     const desc = document.querySelector('.description')
-    
+
     function renderPage() {
         const id = (new URLSearchParams(window.location.search)).get('id')
         if (!/^\d$/.test(id))
