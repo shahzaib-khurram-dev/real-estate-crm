@@ -220,7 +220,7 @@ main {
     width: 22px;
     position: absolute;
     top: 13px;
-    left: 26px;
+    left: 2.5vw;
     opacity: 0.6;
 }
 
@@ -343,4 +343,174 @@ aside {
 
 .sidebar-prop-title {
     font-weight: 600;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 8px;
+        padding: 8px 4%;
+    }
+
+    .header-title {
+        font-size: 1.1rem;
+    }
+
+    #search {
+        width: 200px;
+    }
+
+    .search-icon {
+        left: 4vw;
+        top: 25px;
+    }
+
+    .auth-btns {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        top: 30%;
+    }
+
+    .modal:modal {
+        width: 80%;
+        height: 95vh;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .property-container {
+        width: 100%;
+    }
+
+    aside {
+        width: 100%;
+        border-left: none;
+        border-top: 2px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .card {
+        height: auto;
+    }
+
+    .infinte-scroll {
+        height: auto;
+        max-height: 300px;
+    }
+
+    .user-prop-container {
+        height: auto;
+        max-height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 10px 4%;
+        gap: 6px;
+    }
+
+    .header-title {
+        font-size: 1rem;
+        order: -1;
+    }
+
+    #search {
+        width: 100%;
+    }
+
+    .search-bar {
+        position: relative;
+        width: 100%;
+    }
+
+    .search-icon {
+        left: 1.5vw;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .add-prop {
+        width: 100%;
+    }
+
+    .auth-btns {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 90%;
+        top: 25%;
+    }
+
+    #login-btn,
+    #register-btn {
+        width: 100%;
+    }
+
+    .modal:modal {
+        width: 95%;
+        height: 95vh;
+        border-radius: 1rem;
+        padding-inline: 6%;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .property-container {
+        width: 100%;
+        padding: 0.5rem;
+        justify-content: center;
+    }
+
+    .card {
+        max-width: 100%;
+        width: 100%;
+        flex: 1 1 100%;
+        height: auto;
+    }
+
+    aside {
+        width: 100%;
+        border-left: none;
+        border-top: 2px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .infinte-scroll {
+        height: auto;
+        max-height: 250px;
+    }
+
+    .user-prop-container {
+        height: auto;
+        max-height: 200px;
+    }
+
+    .prop-area-div {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .prop-type-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    #property-type-opt {
+        width: 100%;
+    }
 }
