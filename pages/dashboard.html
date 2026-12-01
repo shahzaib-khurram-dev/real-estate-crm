@@ -16,7 +16,10 @@
             <input type="text" name="search" id="search" placeholder="Search Properties by Title..." autocomplete="off">
         </div>
         <p class="header-title">Dashboard</p>
-        <button class="add-prop" type="button">+ Add Property</button>
+        <div>
+            <button class="logout-btn">Logout</button>
+            <button class="add-prop" type="button">+ Add Property</button>
+        </div>
     </header>
     <main>
         <div class="property-container">
@@ -106,26 +109,25 @@
                     </label>
                 </div>
             </div>
-    
+
             <label for="price">Price</label>
             <input type="number" id="price" required autocomplete="off" name="price" placeholder="e.g. 7,800,000">
             <label for="location">Location</label>
             <input type="text" id="location" required autocomplete="off" name="location"
                 placeholder="e.g. DHA Phase 5, Lahore">
-            <!-- <div> -->
-                <label for="nbr-bedroom">Bedrooms</label>
-                <input type="number" name="nbr-bedroom" id="nbr-bedroom">
-                <label for="nbr-bathroom">Bathrooms</label>
-                <input type="number" name="nbr-bathroom" id="nbr-bathroom">
-                <label for="nbr-floors">Floors</label>
-                <input type="number" id="nbr-floors" name="nbr-floors">
-            <!-- </div> -->
+            <label for="nbr-bedroom">Bedrooms</label>
+            <input type="number" name="nbr-bedroom" id="nbr-bedroom">
+            <label for="nbr-bathroom">Bathrooms</label>
+            <input type="number" name="nbr-bathroom" id="nbr-bathroom">
+            <label for="nbr-floors">Floors</label>
+            <input type="number" id="nbr-floors" name="nbr-floors">
             <label for="description">Description</label>
             <textarea id="description" name="description"></textarea>
-            <div>
-                <span>Upload Image</span>
-                <!-- <input type="file" name="image" id="image-upload" placeholder="add images"> -->
-                <input type="text" name="image" id="image-upload" placeholder="add image url">
+            <span>Upload Image</span>
+            <div class="up-img-div">
+                <input type="file" name="image-file" id="image-upload" placeholder="add images">
+                <span>OR</span>
+                <input type="text" name="image-url" id="image-upload-url" placeholder="add image url">
             </div>
             <div>
                 <span>Property for:</span>
@@ -139,6 +141,18 @@
                 </label>
             </div>
             <button id="register-submit-btn">Add Property</button>
+        </form>
+    </dialog>
+    <dialog id="note-modal" class="modal">
+        <h3>Add Note
+        </h3>
+        <button id="note-btn-close" class="close-modal-btn">&times;</button>
+        <p class="prop-err-msg"></p>
+        <form class="add-prop-form" id="add-note-form" method="dialog">
+            <label for="note">Note</label>
+            <textarea id="note" name="note" placeholder="Write Note for property here..." rows="5"></textarea>
+            <input type="hidden" name="notePropID" id="note-prop-id">
+            <button id="note-submit-btn">Submit</button>
         </form>
     </dialog>
 </body>

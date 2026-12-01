@@ -87,7 +87,8 @@ h1 {
     font-weight: bold;
 }
 
-#register-submit-btn {
+#register-submit-btn,
+#note-submit-btn {
     border: none;
     border-radius: 8px;
     background-color: green;
@@ -345,6 +346,41 @@ aside {
     font-weight: 600;
 }
 
+.logout-btn {
+    width: 120px;
+    height: 30px;
+    padding-top: 0;
+    background-color: lightcoral;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.add-note-btn {
+    width: 70px;
+    height: 20px;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 8px;
+}
+
+.prop-card-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2%;
+}
+
+.up-img-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#image-upload {
+    width: 50%;
+}
+
 @media (max-width: 768px) {
 
     header {
@@ -439,7 +475,8 @@ aside {
         transform: translateY(-50%);
     }
 
-    .add-prop {
+    .add-prop,
+    .logout-btn {
         width: 100%;
     }
 
